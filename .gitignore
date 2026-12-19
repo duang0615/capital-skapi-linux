@@ -1,0 +1,6 @@
+*.pfx
+*.p12
+.twca/
+.env
+*.log
+*.o
